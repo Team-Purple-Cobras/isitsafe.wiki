@@ -1,7 +1,7 @@
 ### Features
 
 * Google Maps API: Ability to use map
-* * Getting map through AJAX call
+** Getting map through AJAX call
 * * Find out if Google API is AJAX
 * * Take address 
 * * Display or mark location
