@@ -1,23 +1,10 @@
-### Features
-
-1. Google Maps API: Ability to use map
-* Getting map through AJAX call
-* Find out if Google API is AJAX
-* Take address 
-* Display or mark location
-* Set the radius to 1 miles
-2. Crime API
-* Get crime location 
-* Location Chicago
-3. Display crime on map
-4. User input box
-
-## Application’s concept
+## Application’s Concept
 This web application receives an address in Chicago from the user and searches for crime incidents within a 50 meters radius and marks them on the map. It also lists all the crime incidents in the area and saves previous searches.
 
-## The motivation
+## The Motivation
+Staying safe in the city of Chicago
 
-## Design process
+## Design Process
 * Project initial design - wireframe
 * Setup project management and assign tasks using Trello and Google Docs
 * Setup team communication via Slack
@@ -45,7 +32,7 @@ Map will show data points of options user chose
 
 4. List also shows up with all data points 
 
-5. List shows up with our Firebase data (Previous search by area, ...)
+5. A list shows up with our Firebase data (Previous search by area, ...)
 
 * The user is only able to see results from Chicago
 
@@ -73,7 +60,7 @@ Map will show data points of options user chose
 * User Interface Animations
 * Command Line Interface 
 
-## Directions for future development
+## Future Development
 * Add other APIs
 * Hide API key
 * Modal alert if address is not valid
