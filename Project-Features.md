@@ -57,6 +57,15 @@ Map will show data points of options user chose
 * User Interface Animations
 * Command Line Interface 
 
-
 ## Directions for future development
-	List of Trello V2.0
+* Add other APIs
+* Hide API key
+* Modal alert if address is not valid
+* Incorporate hotel, Airbnb or similar APIs
+* Highlight marker on the map when clicking on the event in the table
+* Clean up previous search spacing 
+* Data validation backend - prevent spoofing
+* Restrict year on crime API - give option to user
+* When a user clicks a previous location, it automatically searches for that address
+* Additional frontend data validation besides Google
+* Custom marker images with different colors
