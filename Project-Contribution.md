@@ -1,9 +1,9 @@
 ## Team Members: 
 
-Brian brianhagy@gmail.com
-Kiwon kiwonnam2016@u.northwestern.edu
-Paige sk8asd123@gmail.com
-Babak babakshahian2022@u.northwestern.edu
+* Brian brianhagy@gmail.com
+* Kiwon kiwonnam2016@u.northwestern.edu
+* Paige sk8asd123@gmail.com
+* Babak babakshahian2022@u.northwestern.edu
 
 ## Group Tasks:
 
