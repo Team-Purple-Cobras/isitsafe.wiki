@@ -59,6 +59,8 @@ Map will show data points of options user chose
 	* Limiting results to 50m radius
 * User Interface Animations
 * Command Line Interface 
+* HTML and CSS validators
+* JSLint
 
 ## Future Development
 * Add other APIs
