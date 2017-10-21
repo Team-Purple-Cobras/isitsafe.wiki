@@ -13,7 +13,7 @@ Staying safe in the city of Chicago
 * Work on Crime API - JS
 * Work on Google Maps API - JS
 * Work on Firebase - backend
-* Integrate codes
+* Integrate code
 * Add extra features - JS
 * Improve layout and style - HTML and CSS
 * clean up code
